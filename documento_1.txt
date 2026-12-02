@@ -1,2 +1,3 @@
 Este es mi documento principal y esto quedara en el commit "Init"
 este es el segundo commit "commit 2"
+Voy a incorporar esta nueva línea en la rama new-feature con el commit "new line on new-feature"
