@@ -3,3 +3,5 @@ este es el segundo commit "commit 2"
 Voy a incorporar esta nueva línea en la rama new-feature con el commit "new line on new-feature"
 
 Aqui voy a hacer un nuevo commit sobre en main despues del merge "new line on main after merge"
+
+Aqui voy a hacer el segundo commit sobre main despues del merge "second line after merge" 
