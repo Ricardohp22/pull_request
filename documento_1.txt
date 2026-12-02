@@ -4,3 +4,4 @@ Voy a incorporar esta nueva línea en la rama new-feature con el commit "new lin
 
 Aqui voy a hacer un nuevo commit sobre en main despues del merge "new line on main after merge"
 Aqui voy a hacer la primer linea sobre feature-2 "first commit on feature-2"
+Aqui voy a hacer la segunda linea sobre feature-2 "second commit on feature-2"
